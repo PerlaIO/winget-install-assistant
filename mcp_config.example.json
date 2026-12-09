@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "winget-install-assistant": {
+      "command": "C:\\Users\\User\\ƒ…—‰ˆ—˜”\\ „™\\‚‰-š…š-Œ…Œ‘\\MCP\\venv\\Scripts\\python.exe",
+      "args": ["main.py"],
+      "cwd": "C:\\Users\\User\\ƒ…—‰ˆ—˜”\\ „™\\‚‰-š…š-Œ…Œ‘\\MCP"
+    }
+  }
+}
